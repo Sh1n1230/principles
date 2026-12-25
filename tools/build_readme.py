@@ -1,4 +1,16 @@
-"""links.json から README.md を生成する．--check で差分があれば失敗する．"""
+"""Generate README.md from links.json.
+
+links.json is the single source of truth for the list. This script reads it
+and writes README.md: a fixed header followed by one line per link,
+"- [title](url) — why".
+
+Usage:
+    python tools/build_readme.py          # rewrite README.md
+    python tools/build_readme.py --check  # exit 1 if README.md is out of date
+
+CI runs the --check form on every pull request and every push to main, so
+edit links.json, run the script, and commit both files together.
+"""
 
 import json
 import sys
@@ -8,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 HEADER = """# principles
 
-Links to pages that put my principles into words, each with one line on why it matters.
+My own principles. Each one links to a page that says it well, with one line on why it matters to me.
 
 Inspired by [narze/awesome-websites-as-answers](https://github.com/narze/awesome-websites-as-answers).
 

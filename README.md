@@ -1,6 +1,6 @@
 # principles
 
-Links to pages that put my principles into words, each with one line on why it matters.
+My own principles. Each one links to a page that says it well, with one line on why it matters to me.
 
 Inspired by [narze/awesome-websites-as-answers](https://github.com/narze/awesome-websites-as-answers).
 
