@@ -1,0 +1,59 @@
+{
+  "links": [
+    {
+      "title": "No Meat Proxy",
+      "url": "https://nomeatproxy.com/",
+      "why": "Don't pass on AI output you haven't understood and verified. If your name is on it, you are accountable for it."
+    },
+    {
+      "title": "AI Manifesto (Noëlle van Dijk)",
+      "url": "https://noellevandijk.com/ai-manifesto/",
+      "why": "Use AI to make what couldn't be made otherwise, not to replace other methods, and say when you used it."
+    },
+    {
+      "title": "It's rude to show AI output to people (Alex Martsinovich)",
+      "url": "https://distantprovince.by/posts/its-rude-to-show-ai-output-to-people/",
+      "why": "Relay AI output only when you have adopted it as your own or the recipient asked for it."
+    },
+    {
+      "title": "Stop Sloppypasta",
+      "url": "https://stopsloppypasta.ai",
+      "why": "Read, verify and distill LLM output before sharing it, and disclose how AI helped."
+    },
+    {
+      "title": "Don't ask to ask, just ask",
+      "url": "https://dontasktoask.com/",
+      "why": "Skip \"is anyone familiar with X?\" and ask the actual question."
+    },
+    {
+      "title": "itdidnt.work",
+      "url": "https://itdidnt.work/",
+      "why": "Don't just say \"it didn't work\". Say what you wanted, what you did, what you expected and what happened instead."
+    },
+    {
+      "title": "Conventional Comments",
+      "url": "https://conventionalcomments.org/#community-built-projects-and-tools",
+      "why": "Label review comments (suggestion, issue, question and so on) and mark each as blocking or non-blocking, so it is clear what must be resolved before merging."
+    },
+    {
+      "title": "Conventional Commits",
+      "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+      "why": "Write commit messages in a fixed format (feat:, fix: and so on), so the history says what kind of change each commit is."
+    },
+    {
+      "title": "UTF-8 Everywhere",
+      "url": "https://utf8everywhere.org/",
+      "why": "Use UTF-8 for all text, so any mix of languages just works."
+    },
+    {
+      "title": "Brutalist Web Design",
+      "url": "https://brutalist-web.design/",
+      "why": "A website's materials are its content and its visitors. Add decoration only to solve a specific problem."
+    },
+    {
+      "title": "Motherfucking Website",
+      "url": "https://motherfuckingwebsite.com/",
+      "why": "Lightweight, readable and working on every device is the baseline for the web."
+    }
+  ]
+}
