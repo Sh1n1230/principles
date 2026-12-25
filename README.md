@@ -1,18 +1,18 @@
 # principles
 
-自分が大事にしている考え方を，それを言い表しているページで示すリンク集です．各リンクに「なぜ大事か」を一行添えています．
+Links to pages that put my principles into words, each with one line on why it matters.
 
-着想元：[narze/awesome-websites-as-answers](https://github.com/narze/awesome-websites-as-answers)
+Inspired by [narze/awesome-websites-as-answers](https://github.com/narze/awesome-websites-as-answers).
 
-## リンク
+## Links
 
-- [No Meat Proxy](https://nomeatproxy.com/) — AI の出力を理解・検証しないまま人に渡さない．自分の名前が載る仕事の説明責任は自分にある．
-- [AI Manifesto（Noëlle van Dijk）](https://noellevandijk.com/ai-manifesto/) — AI は代替ではなく探索の道具として使い，使ったことは明示する．撮れるものは撮る．
-- [It's rude to show AI output to people（Alex Martsinovich）](https://distantprovince.by/posts/its-rude-to-show-ai-output-to-people/) — AI の出力は自分のものとして引き受けたときか，相手が望んだときにだけ人に渡す．
-- [Stop Sloppypasta](https://stopsloppypasta.ai) — 読まず，確かめず，削らずに LLM の出力を人に貼らない．AI をどう使ったかは明かす．
-- [Don't ask to ask, just ask](https://dontasktoask.com/) — 「誰か詳しい人いますか」と聞かず，最初から質問そのものを書く．
-- [itdidnt.work](https://itdidnt.work/) — 「動かない」で済ませず，やりたかったこと，やったこと，期待した結果，実際の結果を書いて報告する．
-- [Conventional Comments](https://conventionalcomments.org/#community-built-projects-and-tools) — レビューコメントにラベルを付け，提案か問題か，ブロッキングかどうかを読み手に誤解なく伝える．
-- [UTF-8 Everywhere](https://utf8everywhere.org/) — テキストは UTF-8 に揃え，どの言語が混ざっても壊れないことを前提にする．
-- [Brutalist Web Design](https://brutalist-web.design/) — Web サイトの素材は内容と読み手．装飾は課題を解くときだけ加える．
-- [Motherfucking Website](https://motherfuckingwebsite.com/) — 軽く，読めて，どの端末でも動くことが Web の基本．
+- [No Meat Proxy](https://nomeatproxy.com/) — Don't pass on AI output you haven't understood and verified. If your name is on it, you are accountable for it.
+- [AI Manifesto (Noëlle van Dijk)](https://noellevandijk.com/ai-manifesto/) — Use AI to make what couldn't be made otherwise, not to replace other methods, and say when you used it. If an idea can be photographed, photograph it.
+- [It's rude to show AI output to people (Alex Martsinovich)](https://distantprovince.by/posts/its-rude-to-show-ai-output-to-people/) — Relay AI output only when you have adopted it as your own or the recipient asked for it.
+- [Stop Sloppypasta](https://stopsloppypasta.ai) — Read, verify and distill LLM output before sharing it, and disclose how AI helped.
+- [Don't ask to ask, just ask](https://dontasktoask.com/) — Skip "is anyone familiar with X?" and ask the actual question.
+- [itdidnt.work](https://itdidnt.work/) — Don't just say "it didn't work". Say what you wanted, what you did, what you expected and what happened instead.
+- [Conventional Comments](https://conventionalcomments.org/#community-built-projects-and-tools) — Label review comments (suggestion, issue, question and so on) and say whether each must be resolved before merging, so the intent is clear.
+- [UTF-8 Everywhere](https://utf8everywhere.org/) — Use UTF-8 for all text, so any mix of languages just works.
+- [Brutalist Web Design](https://brutalist-web.design/) — A website's materials are its content and its visitors. Add decoration only to solve a specific problem.
+- [Motherfucking Website](https://motherfuckingwebsite.com/) — Lightweight, readable and working on every device is the baseline for the web.
